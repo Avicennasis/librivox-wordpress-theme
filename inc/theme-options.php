@@ -90,9 +90,10 @@ function librivox_options_do_page() {
 function librivox_options_validate( $input ) {
 
 	// Our checkbox value is either 0 or 1
-	if ( ! isset( $input['hiderss'] ) )
+	if ( ! isset( $input['hiderss'] ) ) {
 		$input['hiderss'] = null;
-		$input['hiderss'] = ( $input['hiderss'] == 1 ? 1 : 0 );
+	}
+	$input['hiderss'] = ( $input['hiderss'] == 1 ? 1 : 0 );
 
 	// Our text option must be safe text with no HTML tags
 	$input['twitterurl'] = wp_filter_nohtml_kses( $input['twitterurl'] );

@@ -49,7 +49,7 @@
 			<!-- Search Form -->
 		<div class="search-wrap">		
 			 <form action="<?= LIBRIVOX_CATALOG_SEARCH;  ?>" role="search" id="searchform" method="get" class="searchform">
-				 <label class="assistive-text" for="s">Search Librivox</label>
+				 <label class="assistive-text" for="s">Search LibriVox</label>
 				 <input placeholder="Search by Author, Title or Reader" id="q" name="q" class="field" />
 				 <input type="submit" value="<?php _e('Search'); ?>" id="searchsubmit"  class="submit" />
 			</form>	

@@ -70,7 +70,7 @@ add_image_size( 'home-icons', 80, 80, true );
 function librivox_scripts() {
 
 	wp_enqueue_style( 'style', get_stylesheet_uri() );	
-	wp_enqueue_script( 'small-meu', get_template_directory_uri() . '/js/small-menu.js', array( 'jquery' ), 'v1', true );
+	wp_enqueue_script( 'small-menu', get_template_directory_uri() . '/js/small-menu.js', array( 'jquery' ), 'v1', true );
 	
 	if ( is_singular() && comments_open() && get_option( 'thread_comments' ) ) {
 		wp_enqueue_script( 'comment-reply' );
@@ -182,7 +182,7 @@ function format_results($items)
 	return $html;
 }
 
-// Lets try to re-use as much formatting code from catalog as possible such as
+// Let's try to re-use as much formatting code from catalog as possible such as
 // create_full_title and format_authors.
 require_once(ABSPATH . '../catalog/application/helpers/previewer_helper.php');
 function base_url() { return LIBRIVOX_CATALOG_URL; }

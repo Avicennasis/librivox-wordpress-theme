@@ -36,7 +36,7 @@ function is_ipod() {
 
 /***************************************************************
 * Function is_android
-* Detect an android device. They *SHOULD* all behave the same
+* Detect an Android device. They *SHOULD* all behave the same
 ***************************************************************/
 
 function is_android() {
@@ -46,7 +46,7 @@ function is_android() {
 
 /***************************************************************
 * Function is_blackberry
-* Detect a blackberry device 
+* Detect a BlackBerry device
 ***************************************************************/
 
 function is_blackberry() {

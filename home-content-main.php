@@ -45,7 +45,7 @@
 			 	</div><!-- end .bottom-boxes -->
 			</div><!-- end .block-wrap --> 
 			       
-	     </div> <!-- .end .homepage-main-wrap -->
+	     </div> <!-- end .homepage-main-wrap -->
 	     
 
 <?php endwhile; ?>	
